@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZKP Passwordless Authentication Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 2rem auto;
+        }
+        fieldset {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 0.5rem;
+        }
+        input {
+            width: 100%;
+            padding: 0.4rem;
+            margin-top: 0.2rem;
+        }
+        button {
+            margin-top: 0.8rem;
+            padding: 0.5rem 1rem;
+        }
+        #log {
+            border: 1px solid #ccc;
+            padding: 0.5rem;
+            min-height: 50px;
+            white-space: pre-wrap;
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+<h1>ZKP-Based Passwordless Authentication</h1>
+
+<fieldset>
+    <legend>Register</legend>
+    <form id="registerForm">
+        <label>Username:
+            <input type="text" id="regUsername" required>
+        </label>
+        <label>Password:
+            <input type="password" id="regPassword" required>
+        </label>
+        <button type="submit">Register</button>
+    </form>
+</fieldset>
+
+<fieldset>
+    <legend>Login (ZKP)</legend>
+    <form id="loginForm">
+        <label>Username:
+            <input type="text" id="loginUsername" required>
+        </label>
+        <label>Password:
+            <input type="password" id="loginPassword" required>
+        </label>
+        <button type="submit">Login</button>
+    </form>
+</fieldset>
+
+<h3>Log</h3>
+<div id="log"></div>
+
+<script src="client.js"></script>
+</body>
+</html>
